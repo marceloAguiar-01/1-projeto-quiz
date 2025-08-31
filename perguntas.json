@@ -1,0 +1,332 @@
+[
+  {
+    "nivel": "facil",
+    "pergunta": "Qual é a função principal de um switch em redes de computadores?",
+    "alternativas": [
+      "Conectar dispositivos em uma LAN",
+      "Fornecer energia elétrica",
+      "Armazenar arquivos",
+      "Traduzir endereços IP"
+    ],
+    "correta": 0
+  },
+  {
+    "nivel": "facil",
+    "pergunta": "Qual destes dispositivos é considerado hardware de saída?",
+    "alternativas": [
+      "Mouse",
+      "Teclado",
+      "Monitor",
+      "Pendrive"
+    ],
+    "correta": 2
+  },
+  {
+    "nivel": "facil",
+    "pergunta": "Em Python, qual é o resultado de print(2+3)?",
+    "alternativas": [
+      "23",
+      "5",
+      "2+3",
+      "Erro"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "facil",
+    "pergunta": "O que significa IP na rede de computadores?",
+    "alternativas": [
+      "Internet Provider",
+      "Internet Protocol",
+      "Internal Port",
+      "Information Package"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "facil",
+    "pergunta": "Qual destes é um dispositivo de armazenamento?",
+    "alternativas": [
+      "Monitor",
+      "HD",
+      "Teclado",
+      "Placa de rede"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "facil",
+    "pergunta": "Em Python, como declaramos uma lista?",
+    "alternativas": [
+      "()",
+      "{}",
+      "[]",
+      "<>"
+    ],
+    "correta": 2
+  },
+  {
+    "nivel": "facil",
+    "pergunta": "Qual camada do modelo OSI é responsável pela entrega de pacotes?",
+    "alternativas": [
+      "Física",
+      "Rede",
+      "Transporte",
+      "Aplicação"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "facil",
+    "pergunta": "Qual destes é considerado um periférico de entrada?",
+    "alternativas": [
+      "Monitor",
+      "Impressora",
+      "Mouse",
+      "Caixa de som"
+    ],
+    "correta": 2
+  },
+  {
+    "nivel": "facil",
+    "pergunta": "Qual a extensão padrão de arquivos Python?",
+    "alternativas": [
+      ".java",
+      ".py",
+      ".exe",
+      ".txt"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "facil",
+    "pergunta": "Em redes de computadores, o que é Wi-Fi?",
+    "alternativas": [
+      "Cabo de rede",
+      "Protocolo de Internet",
+      "Rede sem fio",
+      "Servidor"
+    ],
+    "correta": 2
+  },
+  {
+    "nivel": "medio",
+    "pergunta": "Qual protocolo é usado para envio de emails?",
+    "alternativas": [
+      "FTP",
+      "SMTP",
+      "HTTP",
+      "SNMP"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "medio",
+    "pergunta": "Qual parte do computador é responsável por processar dados?",
+    "alternativas": [
+      "RAM",
+      "HD",
+      "CPU",
+      "Placa mãe"
+    ],
+    "correta": 2
+  },
+  {
+    "nivel": "medio",
+    "pergunta": "Em Python, qual a saída de: len('OpenAI')?",
+    "alternativas": [
+      "5",
+      "6",
+      "7",
+      "Erro"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "medio",
+    "pergunta": "O que significa DNS em redes?",
+    "alternativas": [
+      "Domain Name System",
+      "Digital Network Server",
+      "Data Name Source",
+      "Domain Network Service"
+    ],
+    "correta": 0
+  },
+  {
+    "nivel": "medio",
+    "pergunta": "Qual destes componentes é volátil?",
+    "alternativas": [
+      "HD",
+      "Pendrive",
+      "RAM",
+      "SSD"
+    ],
+    "correta": 2
+  },
+  {
+    "nivel": "medio",
+    "pergunta": "Em Python, como criamos um dicionário?",
+    "alternativas": [
+      "[]",
+      "()",
+      "{}",
+      "<>"
+    ],
+    "correta": 2
+  },
+  {
+    "nivel": "medio",
+    "pergunta": "Qual camada do modelo OSI está relacionada a criptografia?",
+    "alternativas": [
+      "Aplicação",
+      "Sessão",
+      "Apresentação",
+      "Transporte"
+    ],
+    "correta": 2
+  },
+  {
+    "nivel": "medio",
+    "pergunta": "Qual é a principal função da placa-mãe?",
+    "alternativas": [
+      "Armazenar dados",
+      "Controlar periféricos",
+      "Interligar todos os componentes",
+      "Fornecer energia"
+    ],
+    "correta": 2
+  },
+  {
+    "nivel": "medio",
+    "pergunta": "Em Python, qual o tipo retornado por input()?",
+    "alternativas": [
+      "int",
+      "str",
+      "float",
+      "bool"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "medio",
+    "pergunta": "Qual porta padrão é usada pelo protocolo HTTPS?",
+    "alternativas": [
+      "21",
+      "25",
+      "80",
+      "443"
+    ],
+    "correta": 3
+  },
+  {
+    "nivel": "dificil",
+    "pergunta": "Qual protocolo funciona na camada de transporte e é orientado à conexão?",
+    "alternativas": [
+      "UDP",
+      "TCP",
+      "ICMP",
+      "ARP"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "dificil",
+    "pergunta": "Qual componente do processador executa operações aritméticas?",
+    "alternativas": [
+      "Registradores",
+      "ULA",
+      "Cache",
+      "Control Unit"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "dificil",
+    "pergunta": "Em Python, qual será a saída de: list(range(2,10,2))?",
+    "alternativas": [
+      "[2,3,4,5,6,7,8,9]",
+      "[2,4,6,8]",
+      "[2,5,8]",
+      "[2,10]"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "dificil",
+    "pergunta": "Qual protocolo é responsável pela resolução de endereços IP em endereços MAC?",
+    "alternativas": [
+      "ARP",
+      "RARP",
+      "ICMP",
+      "NAT"
+    ],
+    "correta": 0
+  },
+  {
+    "nivel": "dificil",
+    "pergunta": "Qual tecnologia permite múltiplos sistemas operacionais em uma única máquina?",
+    "alternativas": [
+      "Dual Boot",
+      "Virtualização",
+      "Cluster",
+      "RAID"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "dificil",
+    "pergunta": "Em Python, qual será a saída: {x:x**2 for x in range(3)}?",
+    "alternativas": [
+      "{0:0,1:1,2:4}",
+      "{0:1,1:2,2:3}",
+      "[0,1,2]",
+      "Erro"
+    ],
+    "correta": 0
+  },
+  {
+    "nivel": "dificil",
+    "pergunta": "Qual camada do modelo OSI utiliza o protocolo ICMP?",
+    "alternativas": [
+      "Aplicação",
+      "Rede",
+      "Transporte",
+      "Enlace"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "dificil",
+    "pergunta": "Qual tipo de memória é usada para armazenar instruções de inicialização do computador?",
+    "alternativas": [
+      "RAM",
+      "ROM",
+      "Cache",
+      "SSD"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "dificil",
+    "pergunta": "Em Python, qual a saída: bool([])?",
+    "alternativas": [
+      "True",
+      "False",
+      "Erro",
+      "None"
+    ],
+    "correta": 1
+  },
+  {
+    "nivel": "dificil",
+    "pergunta": "Qual protocolo é usado para transferência de arquivos com segurança?",
+    "alternativas": [
+      "FTP",
+      "TFTP",
+      "SFTP",
+      "SMTP"
+    ],
+    "correta": 2
+  }
+]
